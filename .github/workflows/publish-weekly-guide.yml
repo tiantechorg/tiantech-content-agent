@@ -6,7 +6,6 @@ on:
       - main
     paths:
       - "queue/current.json"
-      - "images/**"
   workflow_dispatch:
     inputs:
       confirm_publish:
